@@ -27,3 +27,6 @@ terraform.rc
 
 # Provider credentials (if you accidentally commit them 😬)
 aws_credentials.json
+
+#ignore a specific file
+ec2/new_key_1.pem
