@@ -17,7 +17,7 @@ resource "random_password" "rds_master_password" {
 }
 
 resource "aws_secretsmanager_secret" "rds_master_secret" {
-  name = "rds-master-password1" 
+  name = "rds-master-password2" 
   description = "RDS master password for my-rds-instance"
 }
 

@@ -36,7 +36,6 @@ terraform_plan_pprd:
     - 'terraform_validate_pprd'
   script:
     - terraform plan -var-file=pprd.tfvars -out="pprd_planfile.tfplan"
-    # - terraform plan -var-file=pprd.tfvars -out="pprd_planfile.tfplan" -target=module.aws_autoscaling
   artifacts:
     untracked: false
     when: always
